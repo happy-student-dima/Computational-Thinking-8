@@ -1,0 +1,5 @@
+print("Knock knock")
+imput("Banana")
+print("Banana")
+print("Knock Knock")
+imput("")
